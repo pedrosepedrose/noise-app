@@ -2,7 +2,7 @@
 
 An ultra-light noise generator for your menu bar. No frills.
 
-Noise sits in your menu bar with six colors, a volume slider, a timer and a bell. Click a color and it plays. There's nothing to set up, no account and no library of soundscapes to scroll through. The sound is made live on your Mac, so it never loops and it needs no internet connection.
+Noise sits in your menu bar with six colors, a volume slider, a timer, and a bell. Click a color and it plays. There's nothing to set up, no account, and no library of soundscapes to scroll through. The sound is made live on your Mac, so it never loops and it needs no internet connection.
 
 **[Download for Mac](https://github.com/pedrosepedrose/noise-app/releases/latest/download/Noise-mac.zip)** · macOS 13 or later · Apple Silicon and Intel · 1.2 MB
 
@@ -18,7 +18,7 @@ Steps 2 and 3 are only needed once, because this build isn't notarized by Apple.
 
 ## What it does
 
-- Six colors: Brown, Pink, White, Grey, Infra and Ultra. Click one and it plays.
+- Six colors: Brown, Pink, White, Grey, Infra, and Ultra. Click one and it plays.
 - A timer that fades the noise out, and a bell on an interval.
 - Adjust: ten band sliders and Width, to shape your own.
 - Output: send the noise to one speaker while the rest of the Mac's sound stays where it is.
@@ -37,4 +37,4 @@ Email [support@doralicedoralice.com](mailto:support@doralicedoralice.com?subject
 
 ---
 
-Made by Pedro at [Doralice](https://doralicedoralice.com). This repository hosts releases only.
+Made by [Doralice](https://doralicedoralice.com). This repository hosts releases only.
